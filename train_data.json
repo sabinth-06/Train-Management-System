@@ -1,0 +1,341 @@
+{
+  "trains": [
+    {
+      "train_id": 102,
+      "train_name": "Shatabdi Express",
+      "source": "New Delhi",
+      "destination": "Jaipur",
+      "total_seats": 5,
+      "available_seats": 0,
+      "confirmed_passengers": [
+        {
+          "passenger_id": 3,
+          "name": "Amit Verma",
+          "age": 42,
+          "gender": "M",
+          "seat_number": 1,
+          "status": "Confirmed",
+          "booking_time": "2026-05-25 11:05:12"
+        },
+        {
+          "passenger_id": 4,
+          "name": "Sunita Rao",
+          "age": 65,
+          "gender": "F",
+          "seat_number": 2,
+          "status": "Confirmed",
+          "booking_time": "2026-05-25 11:10:00"
+        },
+        {
+          "passenger_id": 6,
+          "name": "Anjali Singh",
+          "age": 30,
+          "gender": "F",
+          "seat_number": 4,
+          "status": "Confirmed",
+          "booking_time": "2026-05-25 11:15:45"
+        },
+        {
+          "passenger_id": 8,
+          "name": "Sneha Reddy",
+          "age": 24,
+          "gender": "F",
+          "seat_number": 5,
+          "status": "Confirmed",
+          "booking_time": "2026-05-25 11:25:00"
+        },
+        {
+          "passenger_id": 9,
+          "name": "Kabir Malhotra",
+          "age": 33,
+          "gender": "M",
+          "seat_number": 5,
+          "status": "Confirmed",
+          "booking_time": "2026-05-25 11:30:10"
+        }
+      ],
+      "waiting_list": [
+        {
+          "passenger_id": 1,
+          "name": "lok",
+          "age": 1,
+          "gender": "M",
+          "status": "Waiting",
+          "booking_time": "2026-05-25 18:00:14"
+        },
+        {
+          "passenger_id": 18,
+          "name": "lok",
+          "age": 13,
+          "gender": "M",
+          "status": "Waiting",
+          "booking_time": "2026-05-25 18:00:43"
+        }
+      ]
+    },
+    {
+      "train_id": 103,
+      "train_name": "Garib Rath",
+      "source": "Ahmedabad",
+      "destination": "Mumbai",
+      "total_seats": 8,
+      "available_seats": 5,
+      "confirmed_passengers": [
+        {
+          "passenger_id": 10,
+          "name": "Manoj Kumar",
+          "age": 50,
+          "gender": "M",
+          "seat_number": 1,
+          "status": "Confirmed",
+          "booking_time": "2026-05-25 09:30:00"
+        },
+        {
+          "passenger_id": 11,
+          "name": "Deepa Shah",
+          "age": 48,
+          "gender": "F",
+          "seat_number": 2,
+          "status": "Confirmed",
+          "booking_time": "2026-05-25 09:35:15"
+        },
+        {
+          "passenger_id": 12,
+          "name": "Ramesh Chawla",
+          "age": 72,
+          "gender": "M",
+          "seat_number": 3,
+          "status": "Confirmed",
+          "booking_time": "2026-05-25 09:40:00"
+        }
+      ],
+      "waiting_list": []
+    },
+    {
+      "train_id": 104,
+      "train_name": "Duronto Express",
+      "source": "Kolkata",
+      "destination": "New Delhi",
+      "total_seats": 12,
+      "available_seats": 10,
+      "confirmed_passengers": [
+        {
+          "passenger_id": 13,
+          "name": "Sourav Ghosh",
+          "age": 29,
+          "gender": "M",
+          "seat_number": 1,
+          "status": "Confirmed",
+          "booking_time": "2026-05-25 08:15:00"
+        },
+        {
+          "passenger_id": 14,
+          "name": "Riya Banerjee",
+          "age": 26,
+          "gender": "F",
+          "seat_number": 2,
+          "status": "Confirmed",
+          "booking_time": "2026-05-25 08:22:10"
+        }
+      ],
+      "waiting_list": []
+    },
+    {
+      "train_id": 109,
+      "train_name": "vizag express",
+      "source": "Chennai",
+      "destination": "vizag",
+      "total_seats": 1,
+      "available_seats": 1,
+      "confirmed_passengers": [],
+      "waiting_list": []
+    },
+    {
+      "train_id": 111,
+      "train_name": "kolkata express",
+      "source": "New Delhi",
+      "destination": "Kolkata",
+      "total_seats": 1,
+      "available_seats": 1,
+      "confirmed_passengers": [],
+      "waiting_list": []
+    },
+    {
+      "train_id": 129,
+      "train_name": "AP Express",
+      "source": "New Delhi",
+      "destination": "New Delhi",
+      "total_seats": 1,
+      "available_seats": 1,
+      "confirmed_passengers": [],
+      "waiting_list": []
+    }
+  ],
+  "passengers": [
+    {
+      "passenger_id": 3,
+      "name": "Amit Verma",
+      "age": 42,
+      "gender": "M",
+      "train_id": 102,
+      "seat_number": 1,
+      "status": "Confirmed",
+      "booking_time": "2026-05-25 11:05:12"
+    },
+    {
+      "passenger_id": 4,
+      "name": "Sunita Rao",
+      "age": 65,
+      "gender": "F",
+      "train_id": 102,
+      "seat_number": 2,
+      "status": "Confirmed",
+      "booking_time": "2026-05-25 11:10:00"
+    },
+    {
+      "passenger_id": 6,
+      "name": "Anjali Singh",
+      "age": 30,
+      "gender": "F",
+      "train_id": 102,
+      "seat_number": 4,
+      "status": "Confirmed",
+      "booking_time": "2026-05-25 11:15:45"
+    },
+    {
+      "passenger_id": 8,
+      "name": "Sneha Reddy",
+      "age": 24,
+      "gender": "F",
+      "train_id": 102,
+      "seat_number": 5,
+      "status": "Confirmed",
+      "booking_time": "2026-05-25 11:25:00"
+    },
+    {
+      "passenger_id": 9,
+      "name": "Kabir Malhotra",
+      "age": 33,
+      "gender": "M",
+      "train_id": 102,
+      "seat_number": 5,
+      "status": "Confirmed",
+      "booking_time": "2026-05-25 11:30:10"
+    },
+    {
+      "passenger_id": 1,
+      "name": "lok",
+      "age": 1,
+      "gender": "M",
+      "train_id": 102,
+      "seat_number": null,
+      "status": "Waiting",
+      "booking_time": "2026-05-25 18:00:14"
+    },
+    {
+      "passenger_id": 18,
+      "name": "lok",
+      "age": 13,
+      "gender": "M",
+      "train_id": 102,
+      "seat_number": null,
+      "status": "Waiting",
+      "booking_time": "2026-05-25 18:00:43"
+    },
+    {
+      "passenger_id": 10,
+      "name": "Manoj Kumar",
+      "age": 50,
+      "gender": "M",
+      "train_id": 103,
+      "seat_number": 1,
+      "status": "Confirmed",
+      "booking_time": "2026-05-25 09:30:00"
+    },
+    {
+      "passenger_id": 11,
+      "name": "Deepa Shah",
+      "age": 48,
+      "gender": "F",
+      "train_id": 103,
+      "seat_number": 2,
+      "status": "Confirmed",
+      "booking_time": "2026-05-25 09:35:15"
+    },
+    {
+      "passenger_id": 12,
+      "name": "Ramesh Chawla",
+      "age": 72,
+      "gender": "M",
+      "train_id": 103,
+      "seat_number": 3,
+      "status": "Confirmed",
+      "booking_time": "2026-05-25 09:40:00"
+    },
+    {
+      "passenger_id": 13,
+      "name": "Sourav Ghosh",
+      "age": 29,
+      "gender": "M",
+      "train_id": 104,
+      "seat_number": 1,
+      "status": "Confirmed",
+      "booking_time": "2026-05-25 08:15:00"
+    },
+    {
+      "passenger_id": 14,
+      "name": "Riya Banerjee",
+      "age": 26,
+      "gender": "F",
+      "train_id": 104,
+      "seat_number": 2,
+      "status": "Confirmed",
+      "booking_time": "2026-05-25 08:22:10"
+    }
+  ],
+  "routes": {},
+  "cancellation_history": [
+    {
+      "passenger_id": 15,
+      "passenger_name": "Neha Gupta",
+      "train_id": 101,
+      "train_name": "Rajdhani Express",
+      "seat_number": 3,
+      "cancellation_time": "2026-05-25 12:30:15"
+    },
+    {
+      "passenger_id": 16,
+      "passenger_name": "Vijay Patel",
+      "train_id": 102,
+      "train_name": "Shatabdi Express",
+      "seat_number": 2,
+      "cancellation_time": "2026-05-25 14:15:22"
+    },
+    {
+      "passenger_id": 7,
+      "passenger_name": "Vikram Sen",
+      "train_id": 102,
+      "train_name": "Shatabdi Express",
+      "seat_number": 5,
+      "cancellation_time": "2026-05-25 17:04:13"
+    },
+    {
+      "passenger_id": 5,
+      "passenger_name": "Rohan Gupta",
+      "train_id": 102,
+      "train_name": "Shatabdi Express",
+      "seat_number": 3,
+      "cancellation_time": "2026-05-25 18:00:57"
+    }
+  ],
+  "stations": [
+    "New Delhi",
+    "Jaipur",
+    "Ahmedabad",
+    "Mumbai",
+    "Chennai",
+    "Kolkata",
+    "vizag"
+  ],
+  "last_saved": "2026-05-26T18:11:53.738165"
+}

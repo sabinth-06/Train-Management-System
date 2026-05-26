@@ -1,0 +1,124 @@
+# SAMPLE INPUT FOR TRAIN MANAGEMENT SYSTEM
+
+## Test Case 1: Basic Train Operations
+
+**Menu Choice**: 1 (Add Train)
+- Train ID: 101
+- Train Name: Rajdhani Express
+- Source: New Delhi
+- Destination: Mumbai
+- Total Seats: 3
+
+**Menu Choice**: 1 (Add Train)
+- Train ID: 102
+- Train Name: Shatabdi Express
+- Source: New Delhi
+- Destination: Kolkata
+- Total Seats: 2
+
+**Menu Choice**: 2 (View All Trains)
+Expected Output: Shows both trains with available seats
+
+**Menu Choice**: 3 (Search Train by ID)
+- Train ID: 101
+Expected Output: Shows detailed information of Rajdhani Express
+
+## Test Case 2: Ticket Booking
+
+**Menu Choice**: 5 (Book Ticket)
+- Train ID: 101
+- Passenger ID: 1001
+- Name: Amit Sharma
+- Age: 30
+- Gender: M
+
+**Menu Choice**: 5 (Book Ticket)
+- Train ID: 101
+- Passenger ID: 1002
+- Name: Priya Patel
+- Age: 25
+- Gender: F
+
+**Menu Choice**: 5 (Book Ticket)
+- Train ID: 101
+- Passenger ID: 1003
+- Name: Rohit Kumar
+- Age: 35
+- Gender: M
+
+**Menu Choice**: 5 (Book Ticket) - This should go to waiting list
+- Train ID: 101
+- Passenger ID: 1004
+- Name: Sunita Devi
+- Age: 28
+- Gender: F
+
+## Test Case 3: Waiting List Management
+
+**Menu Choice**: 11 (Display Waiting List)
+- Train ID: 101
+Expected Output: Shows Sunita Devi in waiting list
+
+**Menu Choice**: 6 (Cancel Ticket)
+- Train ID: 101
+- Passenger ID: 1002
+Expected Output: Priya Patel's ticket cancelled, Sunita Devi moved to confirmed seat
+
+## Test Case 4: Cancellation History
+
+**Menu Choice**: 12 (Display Cancellation History)
+Expected Output: Shows Priya Patel's cancellation record
+
+## Test Case 5: Route Management
+
+**Menu Choice**: 7 (Add Station)
+- Station Name: Bangalore
+
+**Menu Choice**: 8 (Add Route)
+- Source: Mumbai
+- Destination: Bangalore
+- Distance: 980
+
+**Menu Choice**: 9 (Find Shortest Route)
+- Starting Station: New Delhi
+- Ending Station: Bangalore
+Expected Output: Shows route via Mumbai (New Delhi -> Mumbai -> Bangalore)
+
+## Test Case 6: Edge Cases
+
+**Menu Choice**: 3 (Search Train by ID)
+- Train ID: 999
+Expected Output: "Train with ID 999 not found!"
+
+**Menu Choice**: 5 (Book Ticket)
+- Train ID: 999
+Expected Output: "Train with ID 999 does not exist!"
+
+**Menu Choice**: 6 (Cancel Ticket)
+- Train ID: 101
+- Passenger ID: 9999
+Expected Output: "Passenger with ID 9999 not found in train 101"
+
+## Test Case 7: Complete Flow
+
+1. Add Train (ID: 201, Name: Local Express, Seats: 5)
+2. Book 5 tickets (all should be confirmed)
+3. Book 2 more tickets (should go to waiting list)
+4. Cancel 1 ticket (should move someone from waiting to confirmed)
+5. View cancellation history
+6. Display waiting list
+7. Delete the train
+8. Try to search deleted train (should show not found)
+
+## Expected Learning Outcomes:
+
+✅ Understanding of vector usage for dynamic train storage
+✅ Implementation of linked list for passenger management
+✅ Queue operations for waiting list FIFO behavior
+✅ Stack operations for cancellation history LIFO behavior
+✅ Unordered_map for O(1) train ID lookups
+✅ Graph traversal using BFS for shortest path
+✅ Memory management (proper allocation/deallocation)
+✅ Edge case handling
+✅ Menu-driven interface design
+✅ Time complexity analysis
